@@ -1,0 +1,13 @@
+{
+  "name": "merge-pdf",
+  "version": "1.0.0",
+  "description": "Free PDF merger — combine multiple PDF files into one document instantly in your browser.",
+  "homepage": "https://mergepdf.biz",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jsvvsolsllc/merge-pdf"
+  },
+  "keywords": ["merge-pdf","pdf-merger","combine-pdf","join-pdf","free-merge-pdf"],
+  "author": "JSVV SOLS LLC",
+  "license": "MIT"
+}
